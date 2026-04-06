@@ -1,0 +1,59 @@
+@model IEnumerable<Able_Tailor_ERP_System.Models.Customer>
+@{
+    ViewData["Title"] = "Customers";
+}
+
+<div class="customers-wrapper">
+
+    <!-- ===== TABLE HEADER BOX ===== -->
+    <div class="table-header-box">
+        <div class="header-row">
+            <div class="col name">Customer Name</div>
+            <div class="col contact">Contact No</div>
+            <div class="col action">View</div>
+            <div class="col action">Edit</div>
+            <div class="col action">Delete</div>
+        </div>
+    </div>
+
+    <!-- ===== TABLE BODY BOX ===== -->
+    <div class="table-body-box">
+
+        @if (Model != null)
+        {
+            foreach (var item in Model)
+            {
+                <div class="body-row">
+                    <div class="col name">@item.CustomerName</div>
+                    <div class="col contact">@item.ContactNo</div>
+                    <div class="col action">
+                        <button class="btn-view">View</button>
+                    </div>
+                    <div class="col action">
+                        <button class="btn-edit"><i class="fa-regular fa-pen-to-square"></i></button>
+                    </div>
+                    <div class="col action">
+                        <button class="btn-delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+            }
+        }
+        else
+        {
+            <div style="padding: 20px; text-align: center;">No customers found in database.</div>
+        }
+
+    </div>
+
+    <!-- ===== PAGINATION ===== -->
+    <div class="pagination">
+        <button class="page-arrow">&#10094;</button>
+        <button class="page-number active">1</button>
+        <button class="page-number">2</button>
+        <button class="page-number">3</button>
+        <span class="dots">....</span>
+        <button class="page-number">5</button>
+        <button class="page-arrow">&#10095;</button>
+    </div>
+
+</div>

@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\.NET(6-sem)\\Able_Tailor_ERP_System - Copy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D8BC0649-0527-4068-A799-E25C98AF4257}|Able_Tailor_ERP_System\\Able_Tailor_ERP_System.csproj|d:\\.net(6-sem)\\able_tailor_erp_system - copy\\able_tailor_erp_system\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D8BC0649-0527-4068-A799-E25C98AF4257}|Able_Tailor_ERP_System\\Able_Tailor_ERP_System.csproj|solutionrelative:able_tailor_erp_system\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8BC0649-0527-4068-A799-E25C98AF4257}|Able_Tailor_ERP_System\\Able_Tailor_ERP_System.csproj|d:\\.net(6-sem)\\able_tailor_erp_system - copy\\able_tailor_erp_system\\controllers\\measurementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8BC0649-0527-4068-A799-E25C98AF4257}|Able_Tailor_ERP_System\\Able_Tailor_ERP_System.csproj|solutionrelative:able_tailor_erp_system\\controllers\\measurementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8BC0649-0527-4068-A799-E25C98AF4257}|Able_Tailor_ERP_System\\Able_Tailor_ERP_System.csproj|d:\\.net(6-sem)\\able_tailor_erp_system - copy\\able_tailor_erp_system\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{D8BC0649-0527-4068-A799-E25C98AF4257}|Able_Tailor_ERP_System\\Able_Tailor_ERP_System.csproj|solutionrelative:able_tailor_erp_system\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8BC0649-0527-4068-A799-E25C98AF4257}|Able_Tailor_ERP_System\\Able_Tailor_ERP_System.csproj|d:\\.net(6-sem)\\able_tailor_erp_system - copy\\able_tailor_erp_system\\views\\inventory\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D8BC0649-0527-4068-A799-E25C98AF4257}|Able_Tailor_ERP_System\\Able_Tailor_ERP_System.csproj|solutionrelative:able_tailor_erp_system\\views\\inventory\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MeasurementController.cs",
+              "DocumentMoniker": "D:\\.NET(6-sem)\\Able_Tailor_ERP_System - Copy\\Able_Tailor_ERP_System\\Controllers\\MeasurementController.cs",
+              "RelativeDocumentMoniker": "Able_Tailor_ERP_System\\Controllers\\MeasurementController.cs",
+              "ToolTip": "D:\\.NET(6-sem)\\Able_Tailor_ERP_System - Copy\\Able_Tailor_ERP_System\\Controllers\\MeasurementController.cs",
+              "RelativeToolTip": "Able_Tailor_ERP_System\\Controllers\\MeasurementController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T17:58:24.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\.NET(6-sem)\\Able_Tailor_ERP_System - Copy\\Able_Tailor_ERP_System\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Able_Tailor_ERP_System\\Views\\Account\\Login.cshtml",
+              "ToolTip": "D:\\.NET(6-sem)\\Able_Tailor_ERP_System - Copy\\Able_Tailor_ERP_System\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Able_Tailor_ERP_System\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-16T09:24:11.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\.NET(6-sem)\\Able_Tailor_ERP_System - Copy\\Able_Tailor_ERP_System\\Views\\Inventory\\Index.cshtml",
+              "RelativeDocumentMoniker": "Able_Tailor_ERP_System\\Views\\Inventory\\Index.cshtml",
+              "ToolTip": "D:\\.NET(6-sem)\\Able_Tailor_ERP_System - Copy\\Able_Tailor_ERP_System\\Views\\Inventory\\Index.cshtml",
+              "RelativeToolTip": "Able_Tailor_ERP_System\\Views\\Inventory\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-15T06:11:15.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\.NET(6-sem)\\Able_Tailor_ERP_System - Copy\\Able_Tailor_ERP_System\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "Able_Tailor_ERP_System\\wwwroot\\css\\site.css",
+              "ToolTip": "D:\\.NET(6-sem)\\Able_Tailor_ERP_System - Copy\\Able_Tailor_ERP_System\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "Able_Tailor_ERP_System\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-02-03T17:24:35.515Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

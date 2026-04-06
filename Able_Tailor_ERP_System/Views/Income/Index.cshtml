@@ -1,0 +1,78 @@
+@model IEnumerable<Able_Tailor_ERP_System.Models.Income>
+
+<div class="page-wrapper">
+
+    <!-- Income Cards -->
+    <div class="income-cards">
+
+        <div class="income-card">
+            <div>
+                <h3>₹@(Model != null ? Model.Sum(x => x.Amount) : 0)</h3>
+                <span>Total Income</span>
+            </div>
+            <div class="card-icon">
+                <i class="fa-solid fa-wallet"></i>
+            </div>
+        </div>
+
+        <div class="income-card">
+            <div>
+                <h3>₹@(Model != null ? Model.Where(x => x.Source?.ToLower().Contains("cash") == true).Sum(x => x.Amount) : 0)</h3>
+                <span>Cash Payment</span>
+            </div>
+            <div class="card-icon">
+                <i class="fa-solid fa-money-bill-wave"></i>
+            </div>
+        </div>
+
+        <div class="income-card">
+            <div>
+                <h3>₹@(Model != null ? Model.Where(x => x.Source?.ToLower().Contains("online") == true).Sum(x => x.Amount) : 0)</h3>
+                <span>Online Payment</span>
+            </div>
+            <div class="card-icon">
+                <i class="fa-solid fa-credit-card"></i>
+            </div>
+        </div>
+
+    </div>
+
+
+    <!-- Income Table -->
+    <div class="table-card">
+
+        <table class="income-table">
+            <thead>
+                <tr>
+                    <th>Record No</th>
+                    <th>Date</th>
+                    <th>Amount</th>
+                    <th>Source</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                @if (Model != null && Model.Any())
+                {
+                    foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>#REC@(item.IncomeId)</td>
+                            <td>@item.Date.ToString("dd MMM yyyy")</td>
+                            <td>₹@item.Amount</td>
+                            <td><span class="badge @(item.Source?.ToLower().Contains("online") == true ? "online" : "cash")">@(item.Source ?? "General")</span></td>
+                        </tr>
+                    }
+                }
+                else
+                {
+                    <tr>
+                        <td colspan="4" style="text-align:center; padding:20px;">No income records found.</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+
+    </div>
+
+</div>

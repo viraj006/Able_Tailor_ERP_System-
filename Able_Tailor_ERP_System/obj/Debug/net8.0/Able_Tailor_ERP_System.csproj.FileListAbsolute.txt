@@ -1,0 +1,107 @@
+D:\.NET(6-sem)\Able_Tailor_ERP_System\Able_Tailor_ERP_System\bin\Debug\net8.0\appsettings.Development.json
+D:\.NET(6-sem)\Able_Tailor_ERP_System\Able_Tailor_ERP_System\bin\Debug\net8.0\appsettings.json
+D:\.NET(6-sem)\Able_Tailor_ERP_System\Able_Tailor_ERP_System\bin\Debug\net8.0\Able_Tailor_ERP_System.staticwebassets.runtime.json
+D:\.NET(6-sem)\Able_Tailor_ERP_System\Able_Tailor_ERP_System\bin\Debug\net8.0\Able_Tailor_ERP_System.staticwebassets.endpoints.json
+D:\.NET(6-sem)\Able_Tailor_ERP_System\Able_Tailor_ERP_System\bin\Debug\net8.0\Able_Tailor_ERP_System.exe
+D:\.NET(6-sem)\Able_Tailor_ERP_System\Able_Tailor_ERP_System\bin\Debug\net8.0\Able_Tailor_ERP_System.deps.json
+D:\.NET(6-sem)\Able_Tailor_ERP_System\Able_Tailor_ERP_System\bin\Debug\net8.0\Able_Tailor_ERP_System.runtimeconfig.json
+D:\.NET(6-sem)\Able_Tailor_ERP_System\Able_Tailor_ERP_System\bin\Debug\net8.0\Able_Tailor_ERP_System.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System\Able_Tailor_ERP_System\bin\Debug\net8.0\Able_Tailor_ERP_System.pdb
+D:\.NET(6-sem)\Able_Tailor_ERP_System\Able_Tailor_ERP_System\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\.NET(6-sem)\Able_Tailor_ERP_System\Able_Tailor_ERP_System\obj\Debug\net8.0\Able_Tailor_ERP_System.GeneratedMSBuildEditorConfig.editorconfig
+D:\.NET(6-sem)\Able_Tailor_ERP_System\Able_Tailor_ERP_System\obj\Debug\net8.0\Able_Tailor_ERP_System.AssemblyInfoInputs.cache
+D:\.NET(6-sem)\Able_Tailor_ERP_System\Able_Tailor_ERP_System\obj\Debug\net8.0\Able_Tailor_ERP_System.AssemblyInfo.cs
+D:\.NET(6-sem)\Able_Tailor_ERP_System\Able_Tailor_ERP_System\obj\Debug\net8.0\Able_Tailor_ERP_System.csproj.CoreCompileInputs.cache
+D:\.NET(6-sem)\Able_Tailor_ERP_System\Able_Tailor_ERP_System\obj\Debug\net8.0\Able_Tailor_ERP_System.MvcApplicationPartsAssemblyInfo.cache
+D:\.NET(6-sem)\Able_Tailor_ERP_System\Able_Tailor_ERP_System\obj\Debug\net8.0\Able_Tailor_ERP_System.RazorAssemblyInfo.cache
+D:\.NET(6-sem)\Able_Tailor_ERP_System\Able_Tailor_ERP_System\obj\Debug\net8.0\Able_Tailor_ERP_System.RazorAssemblyInfo.cs
+D:\.NET(6-sem)\Able_Tailor_ERP_System\Able_Tailor_ERP_System\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\.NET(6-sem)\Able_Tailor_ERP_System\Able_Tailor_ERP_System\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\.NET(6-sem)\Able_Tailor_ERP_System\Able_Tailor_ERP_System\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\.NET(6-sem)\Able_Tailor_ERP_System\Able_Tailor_ERP_System\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\.NET(6-sem)\Able_Tailor_ERP_System\Able_Tailor_ERP_System\obj\Debug\net8.0\scopedcss\bundle\Able_Tailor_ERP_System.styles.css
+D:\.NET(6-sem)\Able_Tailor_ERP_System\Able_Tailor_ERP_System\obj\Debug\net8.0\scopedcss\projectbundle\Able_Tailor_ERP_System.bundle.scp.css
+D:\.NET(6-sem)\Able_Tailor_ERP_System\Able_Tailor_ERP_System\obj\Debug\net8.0\staticwebassets.build.json
+D:\.NET(6-sem)\Able_Tailor_ERP_System\Able_Tailor_ERP_System\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\.NET(6-sem)\Able_Tailor_ERP_System\Able_Tailor_ERP_System\obj\Debug\net8.0\staticwebassets.development.json
+D:\.NET(6-sem)\Able_Tailor_ERP_System\Able_Tailor_ERP_System\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\.NET(6-sem)\Able_Tailor_ERP_System\Able_Tailor_ERP_System\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\.NET(6-sem)\Able_Tailor_ERP_System\Able_Tailor_ERP_System\obj\Debug\net8.0\Able_Tailor_ERP_System.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System\Able_Tailor_ERP_System\obj\Debug\net8.0\refint\Able_Tailor_ERP_System.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System\Able_Tailor_ERP_System\obj\Debug\net8.0\Able_Tailor_ERP_System.pdb
+D:\.NET(6-sem)\Able_Tailor_ERP_System\Able_Tailor_ERP_System\obj\Debug\net8.0\Able_Tailor_ERP_System.genruntimeconfig.cache
+D:\.NET(6-sem)\Able_Tailor_ERP_System\Able_Tailor_ERP_System\obj\Debug\net8.0\ref\Able_Tailor_ERP_System.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\appsettings.Development.json
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\appsettings.json
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\Able_Tailor_ERP_System.staticwebassets.runtime.json
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\Able_Tailor_ERP_System.staticwebassets.endpoints.json
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\Able_Tailor_ERP_System.exe
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\Able_Tailor_ERP_System.deps.json
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\Able_Tailor_ERP_System.runtimeconfig.json
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\Able_Tailor_ERP_System.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\Able_Tailor_ERP_System.pdb
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\Microsoft.Bcl.Cryptography.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\Microsoft.Data.SqlClient.Internal.Logging.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\cs\Microsoft.Data.SqlClient.resources.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\de\Microsoft.Data.SqlClient.resources.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\es\Microsoft.Data.SqlClient.resources.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\fr\Microsoft.Data.SqlClient.resources.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\it\Microsoft.Data.SqlClient.resources.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\ja\Microsoft.Data.SqlClient.resources.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\ko\Microsoft.Data.SqlClient.resources.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\pl\Microsoft.Data.SqlClient.resources.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\ru\Microsoft.Data.SqlClient.resources.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\tr\Microsoft.Data.SqlClient.resources.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\obj\Debug\net8.0\Able_Tailor_ERP_System.csproj.AssemblyReference.cache
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\obj\Debug\net8.0\Able_Tailor_ERP_System.GeneratedMSBuildEditorConfig.editorconfig
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\obj\Debug\net8.0\Able_Tailor_ERP_System.AssemblyInfoInputs.cache
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\obj\Debug\net8.0\Able_Tailor_ERP_System.AssemblyInfo.cs
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\obj\Debug\net8.0\Able_Tailor_ERP_System.csproj.CoreCompileInputs.cache
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\obj\Debug\net8.0\Able_Tailor_ERP_System.MvcApplicationPartsAssemblyInfo.cache
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\obj\Debug\net8.0\Able_Tailor_ERP_System.RazorAssemblyInfo.cache
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\obj\Debug\net8.0\Able_Tailor_ERP_System.RazorAssemblyInfo.cs
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\obj\Debug\net8.0\scopedcss\bundle\Able_Tailor_ERP_System.styles.css
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\obj\Debug\net8.0\scopedcss\projectbundle\Able_Tailor_ERP_System.bundle.scp.css
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\obj\Debug\net8.0\staticwebassets.build.json
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\obj\Debug\net8.0\staticwebassets.development.json
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\obj\Debug\net8.0\Able_Tai.875FE04B.Up2Date
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\obj\Debug\net8.0\Able_Tailor_ERP_System.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\obj\Debug\net8.0\refint\Able_Tailor_ERP_System.dll
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\obj\Debug\net8.0\Able_Tailor_ERP_System.pdb
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\obj\Debug\net8.0\Able_Tailor_ERP_System.genruntimeconfig.cache
+D:\.NET(6-sem)\Able_Tailor_ERP_System - Copy\Able_Tailor_ERP_System\obj\Debug\net8.0\ref\Able_Tailor_ERP_System.dll
