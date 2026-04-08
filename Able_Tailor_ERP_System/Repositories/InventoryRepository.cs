@@ -15,13 +15,14 @@ namespace Able_Tailor_ERP_System.Repositories
             _connectionString = configuration.GetConnectionString("DefaultConnection");
         }
 
-        public List<Inventory> GetAll()
+        public List<Inventory> GetAll(int userId)
         {
             var items = new List<Inventory>();
             using (var connection = new SqlConnection(_connectionString))
             {
                 connection.Open();
-                var command = new SqlCommand("SELECT ItemId, ItemName, Quantity, Price, Category FROM Inventory", connection);
+                var command = new SqlCommand("SELECT ItemId, UserId, ItemName, Quantity, Price, Category FROM Inventory WHERE UserId = @UserId", connection);
+                command.Parameters.AddWithValue("@UserId", userId);
                 using (var reader = command.ExecuteReader())
                 {
                     while (reader.Read())
@@ -29,10 +30,11 @@ namespace Able_Tailor_ERP_System.Repositories
                         items.Add(new Inventory
                         {
                             ItemId = reader.GetInt32(0),
-                            ItemName = reader.GetString(1),
-                            Quantity = reader.GetInt32(2),
-                            Price = reader.GetDecimal(3),
-                            Category = reader.IsDBNull(4) ? "General" : reader.GetString(4)
+                            UserId = reader.GetInt32(1),
+                            ItemName = reader.GetString(2),
+                            Quantity = reader.GetInt32(3),
+                            Price = reader.GetDecimal(4),
+                            Category = reader.IsDBNull(5) ? "General" : reader.GetString(5)
                         });
                     }
                 }
@@ -45,9 +47,10 @@ namespace Able_Tailor_ERP_System.Repositories
             using (var connection = new SqlConnection(_connectionString))
             {
                 connection.Open();
-                var query = "INSERT INTO Inventory (ItemName, Category, Quantity, Price) VALUES (@ItemName, @Category, @Quantity, @Price)";
+                var query = "INSERT INTO Inventory (UserId, ItemName, Category, Quantity, Price) VALUES (@UserId, @ItemName, @Category, @Quantity, @Price)";
                 using (var command = new SqlCommand(query, connection))
                 {
+                    command.Parameters.AddWithValue("@UserId", item.UserId);
                     command.Parameters.AddWithValue("@ItemName", item.ItemName);
                     command.Parameters.AddWithValue("@Category", item.Category ?? "General");
                     command.Parameters.AddWithValue("@Quantity", item.Quantity);
@@ -56,13 +59,14 @@ namespace Able_Tailor_ERP_System.Repositories
                 }
             }
         }
-        public Inventory GetById(int id)
+        public Inventory GetById(int id, int userId)
         {
             using (var connection = new SqlConnection(_connectionString))
             {
                 connection.Open();
-                var command = new SqlCommand("SELECT ItemId, ItemName, Quantity, Price, Category FROM Inventory WHERE ItemId = @Id", connection);
+                var command = new SqlCommand("SELECT ItemId, UserId, ItemName, Quantity, Price, Category FROM Inventory WHERE ItemId = @Id AND UserId = @UserId", connection);
                 command.Parameters.AddWithValue("@Id", id);
+                command.Parameters.AddWithValue("@UserId", userId);
                 using (var reader = command.ExecuteReader())
                 {
                     if (reader.Read())
@@ -70,10 +74,11 @@ namespace Able_Tailor_ERP_System.Repositories
                         return new Inventory
                         {
                             ItemId = reader.GetInt32(0),
-                            ItemName = reader.GetString(1),
-                            Quantity = reader.GetInt32(2),
-                            Price = reader.GetDecimal(3),
-                            Category = reader.IsDBNull(4) ? "General" : reader.GetString(4)
+                            UserId = reader.GetInt32(1),
+                            ItemName = reader.GetString(2),
+                            Quantity = reader.GetInt32(3),
+                            Price = reader.GetDecimal(4),
+                            Category = reader.IsDBNull(5) ? "General" : reader.GetString(5)
                         };
                     }
                 }
@@ -86,7 +91,7 @@ namespace Able_Tailor_ERP_System.Repositories
             using (var connection = new SqlConnection(_connectionString))
             {
                 connection.Open();
-                var query = "UPDATE Inventory SET ItemName = @ItemName, Category = @Category, Quantity = @Quantity, Price = @Price WHERE ItemId = @ItemId";
+                var query = "UPDATE Inventory SET ItemName = @ItemName, Category = @Category, Quantity = @Quantity, Price = @Price WHERE ItemId = @ItemId AND UserId = @UserId";
                 using (var command = new SqlCommand(query, connection))
                 {
                     command.Parameters.AddWithValue("@ItemName", item.ItemName);
@@ -94,20 +99,22 @@ namespace Able_Tailor_ERP_System.Repositories
                     command.Parameters.AddWithValue("@Quantity", item.Quantity);
                     command.Parameters.AddWithValue("@Price", item.Price);
                     command.Parameters.AddWithValue("@ItemId", item.ItemId);
+                    command.Parameters.AddWithValue("@UserId", item.UserId);
                     command.ExecuteNonQuery();
                 }
             }
         }
 
-        public void DeleteItem(int id)
+        public void DeleteItem(int id, int userId)
         {
             using (var connection = new SqlConnection(_connectionString))
             {
                 connection.Open();
-                var query = "DELETE FROM Inventory WHERE ItemId = @Id";
+                var query = "DELETE FROM Inventory WHERE ItemId = @Id AND UserId = @UserId";
                 using (var command = new SqlCommand(query, connection))
                 {
                     command.Parameters.AddWithValue("@Id", id);
+                    command.Parameters.AddWithValue("@UserId", userId);
                     command.ExecuteNonQuery();
                 }
             }
