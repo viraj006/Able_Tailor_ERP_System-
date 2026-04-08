@@ -14,7 +14,13 @@ namespace Able_Tailor_ERP_System.Controllers
 
         public IActionResult Index()
         {
-            var customers = _repository.GetAll();
+            if (HttpContext.Session.GetString("Username") == null)
+            {
+                return RedirectToAction("Login", "Account");
+            }
+
+            int userId = int.Parse(HttpContext.Session.GetString("UserId"));
+            var customers = _repository.GetAll(userId);
             return View(customers);
         }
     }
